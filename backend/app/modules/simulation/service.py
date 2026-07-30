@@ -32,6 +32,7 @@ class SimulationService:
 
         data = SIMULATIONS[threat]
 
+
         ai_result = run_agents(
             threat,
             severity,
@@ -40,7 +41,6 @@ class SimulationService:
             int(stats["avg_health_loss"]),
             data["systems"]
         )
-
 
         return {
 
@@ -66,6 +66,12 @@ class SimulationService:
 
             "recommendation": data["recommendation"],
 
+            "cascade_effects": ai_result["cascade"],
+
+            "oracle_scenarios": ai_result["oracle"],
+
+            "earth_impact": ai_result["earth"],
+
             "timeline": [
 
                 {
@@ -89,7 +95,25 @@ class SimulationService:
                 }
 
             ],
-            
-            "ai_analysis": ai_result,
+
+            "ai_analysis": {
+
+                "threat": ai_result["threat"],
+
+                "severity": ai_result["severity"],
+
+                "impact": ai_result["impact"],
+
+                "explanation": ai_result["explanation"],
+
+                "advisor": ai_result["advisor"],
+
+                "recovery": ai_result["recovery"],
+
+                "traffic_analysis": ai_result["traffic"],
+
+                "report": ai_result["report"]
+
+            }
 
         }

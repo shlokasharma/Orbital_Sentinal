@@ -11,5 +11,11 @@ class MissionState(TypedDict):
     systems: List[str]
 
     impact: str
+    cascade: list
     recovery: str
     report: str
+    earth: dict
+    explanation: str
+    advisor: str
+    oracle: list
+    traffic: dict
