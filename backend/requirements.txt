@@ -1,0 +1,34 @@
+# Orbital Sentinel — backend dependencies (exact pins, verified install)
+# Python 3.11. Grouped by concern.
+
+# --- Web framework / server ---
+fastapi==0.141.1
+uvicorn[standard]==0.52.0
+
+# --- Data validation / settings ---
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# --- Database (PostgreSQL, psycopg v3) ---
+SQLAlchemy==2.0.51
+psycopg[binary]==3.3.4
+
+# --- Data import (UCS Excel -> DB) ---
+pandas==3.0.5
+openpyxl==3.1.5
+
+# --- AI orchestration (LangGraph multi-agent + Groq LLM) ---
+langgraph==1.2.10
+langchain==1.3.14
+langchain-core==1.5.3
+langchain-community==0.4.2
+langchain-groq==1.1.3
+
+# --- RAG knowledge base (Chroma vector store over PDFs) ---
+langchain-text-splitters==1.1.2
+chromadb==1.5.9
+sentence-transformers==5.6.1
+pypdf==6.14.2
+
+# --- Logging ---
+loguru==0.7.3
