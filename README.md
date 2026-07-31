@@ -672,15 +672,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **FastAPI**: Modern Python web framework
 - **Vite**: Lightning-fast frontend tooling
 
----
-
-## 📞 Contact
-
-For questions, issues, or demo requests:
-
-- **GitHub**: [yourusername/orbital-sentinel](https://github.com/yourusername/orbital-sentinel)
-- **Issues**: [Submit an issue](https://github.com/yourusername/orbital-sentinel/issues)
-
----
-
 **Built with ❤️ for space exploration and AI-powered mission control.**
